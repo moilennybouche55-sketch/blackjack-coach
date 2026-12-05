@@ -1,0 +1,26 @@
+{
+  "name": "Blackjack Coach",
+  "short_name": "BJ Coach",
+  "description": "Entraîne-toi au blackjack : chaque décision est analysée et expliquée, probabilités à l’appui.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./#table",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06382a",
+  "theme_color": "#432a1d",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Exercices", "url": "./#exercices" },
+    { "name": "Stratégie de base", "url": "./#strategie" },
+    { "name": "Mes stats", "url": "./#stats" }
+  ]
+}
